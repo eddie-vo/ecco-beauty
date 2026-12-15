@@ -270,7 +270,7 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-3.75px) rot
 
 .hero {
   display: grid;
-  grid-template-columns: minmax(320px, 0.92fr) 1.08fr;
+  grid-template-columns: minmax(320px, 1.2fr) minmax(280px, 0.68fr);
   border-bottom: 1px solid var(--line);
 }
 
@@ -315,7 +315,7 @@ h1 em { font-style: italic; font-weight: 400; }
 .facts {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px 0;
+  gap: 8px 22px;
   margin-top: 36px;
   padding-top: 18px;
   border-top: 1px solid var(--line);
@@ -323,21 +323,11 @@ h1 em { font-style: italic; font-weight: 400; }
   font-size: 0.68rem;
 }
 
-.facts li { display: flex; align-items: center; }
-.facts li + li::before {
-  content: "";
-  width: 3px;
-  height: 3px;
-  margin: 0 12px;
-  border-radius: 50%;
-  background: var(--muted);
-}
-
 .hero-media {
   position: relative;
   overflow: hidden;
-  background: #141b22;
-  min-height: 640px;
+  background: #6a3330;
+  min-height: 680px;
 }
 
 .hero-media img {
@@ -346,7 +336,7 @@ h1 em { font-style: italic; font-weight: 400; }
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 42%;
+  object-position: center top;
 }
 
 .hero-media figcaption,
@@ -742,9 +732,9 @@ blockquote footer {
   .hero { grid-template-columns: 1fr; min-height: 0; }
   .hero-media {
     order: -1;
-    height: 52vh;
-    min-height: 280px;
-    max-height: 460px;
+    height: 70vh;
+    min-height: 420px;
+    max-height: 640px;
   }
   .hero-copy { padding: 36px var(--pad) 48px; }
   h1 { max-width: 14ch; }
@@ -823,5 +813,5 @@ blockquote footer {
     transition: none !important;
     animation: none !important;
   }
-  .hero-media img { object-position: center; }
+  .hero-media img { object-position: center 12%; }
 }
